@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Dhaniya ❤️</title>
+  <style>
+    body{
+      margin:0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg,#ff758c,#ff7eb3);
+      color:#fff;
+      text-align:center;
+    }
+    .page{
+      min-height:100vh;
+      display:none;
+      padding:30px 20px;
+    }
+    .page.active{display:block;}
+    h1,h2{margin-bottom:10px;}
+    .btn{
+      margin-top:25px;
+      padding:12px 28px;
+      background:#fff;
+      color:#ff4f81;
+      border:none;
+      border-radius:25px;
+      font-size:16px;
+      cursor:pointer;
+    }
+    .card{
+      background:rgba(255,255,255,0.2);
+      border-radius:20px;
+      padding:20px;
+      margin:20px auto;
+      max-width:520px;
+    }
+    .photo{
+      width:170px;
+      height:170px;
+      border-radius:24px;
+      object-fit:cover;
+      margin-bottom:14px;
+      box-shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    input{
+      padding:10px;
+      border:none;
+      border-radius:10px;
+      width:80%;
+      margin-top:10px;
+    }
+    .small{opacity:.9;font-size:14px}
+  </style>
+</head>
+<body>
+
+  <!-- Page 1 -->
+  <div class="page active" id="p1">
+    <h1>Hey Dhaniya ❤️</h1>
+    <p>Ek chhota sa surprise sirf tumhare liye…</p>
+    <button class="btn" onclick="nextPage(2)">Open Surprise 🎁</button>
+  </div>
+
+  <!-- Page 2: Message + Photo -->
+  <div class="page" id="p2">
+    <h2>Mera Message 💌</h2>
+    <div class="card">
+      <img class="photo" src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=600&auto=format&fit=crop" alt="Dhaniya" />
+      <p>
+        Dhaniya, tum meri life ka woh hissa ho jiske saath sab kuch thoda zyada khoobsurat lagta hai 💖<br><br>
+        Tumhari smile mere din ko roshan kar deti hai, aur tumhari baatein mere dil ko sukoon deti hain.
+        Chahe din acha ho ya mushkil, main bas tumhara saath chahata hoon — hamesha ❤️
+      </p>
+      <p class="small">— Tumhara, Ashu</p>
+    </div>
+    <button class="btn" onclick="nextPage(3)">Next ➡️</button>
+  </div>
+
+  <!-- Page 3: Cute Question -->
+  <div class="page" id="p3">
+    <h2>Ek Chhota Sa Sawal 🤍</h2>
+    <div class="card">
+      <p>Jab tum smile karti ho, duniya kaisi lagti hai?</p>
+      <input placeholder="Yahan likho…" />
+    </div>
+    <button class="btn" onclick="nextPage(4)">Next ➡️</button>
+  </div>
+
+  <!-- Page 4: Reasons -->
+  <div class="page" id="p4">
+    <h2>Reasons Why I Like You 💕</h2>
+    <div class="card">
+      <p>
+        • Tumhari pyaari si smile 😍<br>
+        • Tumhari simple si baatein 🥰<br>
+        • Tumhara soft nature 💖<br>
+        • Aur woh feeling jo sirf tum deti ho ❤️
+      </p>
+    </div>
+    <button class="btn" onclick="nextPage(5)">Gifts 🎁</button>
+  </div>
+
+  <!-- Page 5: Gifts -->
+  <div class="page" id="p5">
+    <h2>Special Gifts For You 🎁</h2>
+    <div class="card">
+      <h3>💍 Promise</h3>
+      <p>
+        Main promise karta hoon ki main hamesha tumhari respect karunga,
+        tumhari care karunga, aur jab bhi zarurat ho — tumhare saath khada rahunga ❤️
+      </p>
+      <hr style="border:none;border-top:1px solid rgba(255,255,255,.4);margin:14px 0"/>
+      <h3>💌 Virtual Letter</h3>
+      <p>
+        Dear Dhaniya,<br><br>
+        Tum meri zindagi ka woh khubsurat sa chapter ho jise main kabhi skip nahi karna chahta.
+        Yeh website sirf ek gift nahi, balki meri feelings ka chhota sa hissa hai.
+        Thank you for being you. 💫<br><br>
+        With lots of love,<br>
+        Ashu ❤️
+      </p>
+    </div>
+    <button class="btn" onclick="nextPage(6)">Last ❤️</button>
+  </div>
+
+  <!-- Page 6: Final -->
+  <div class="page" id="p6">
+    <h1>Happy Valentine’s Day Dhaniya ❤️</h1>
+    <p>Always stay happy. I’m really lucky to have you 💫</p>
+  </div>
+
+  <script>
+    function nextPage(n){
+      document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+      document.getElementById('p'+n).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
